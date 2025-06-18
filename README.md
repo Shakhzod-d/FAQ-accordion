@@ -27,8 +27,8 @@ A simple accordion faqs page qith plain html, css and a little bit of javascript
 
 ### Links
 
-- Solution URL: [Github Url Solution](https://your-solution-url.com)
-- Live Site URL: [Netlify Live Site](https://your-live-site-url.com)
+- Solution URL: [Github Url Solution](https://github.com/Yaseeru/faq-accordion)
+- Live Site URL: [Netlify Live Site](https://faq-accordion-main-solution.netlify.app)
 
 ## My process
 
